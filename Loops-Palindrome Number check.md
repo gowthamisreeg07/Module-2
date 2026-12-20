@@ -28,7 +28,17 @@ if rev == num:
 else:
     print(num, "is not a palindrome")
 ## Output
-<img width="1055" height="628" alt="image" src="https://github.com/user-attachments/assets/ef17021f-42ad-4755-b6bc-e224f001b5d1" />
+Sample run 1:
+```
+121
+The number is a palindrome
+```
+
+Sample run 2:
+```
+123
+The number is not a palindrome
+```
 
 ## Result
 The Output is Executed Successfully.
