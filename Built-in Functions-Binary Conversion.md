@@ -13,7 +13,7 @@ a = 16
 print(bin(a))
 
 ## Output
-<img width="1041" height="340" alt="image" src="https://github.com/user-attachments/assets/7298ea3f-fe99-43cd-a09f-60f095d2d140" />
+0b10000
 
 ## Result
 The Output is Executed Successfully.
